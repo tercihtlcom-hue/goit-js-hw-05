@@ -4,7 +4,6 @@ const getTotalBalanceByGender = (users, gender) =>
     .map(user => user.balance)                   
     .reduce((total, balance) => total + balance, 0);
 
-// Test kodu
 const allUsers = [
   { name: "Moore Hensley", gender: "male", balance: 2811 },
   { name: "Sharlene Bush", gender: "female", balance: 3821 },
