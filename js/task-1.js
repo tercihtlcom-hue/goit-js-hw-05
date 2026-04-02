@@ -2,7 +2,6 @@ const getUserNames = (users) => {
   return users.map(user => user.name);
 };
 
-// Fonksiyonu çağırırken console.log içine almalısın ki sonucu görebilesin:
 console.log(
   getUserNames([
     {
