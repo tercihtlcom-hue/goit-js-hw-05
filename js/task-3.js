@@ -2,7 +2,6 @@
 const sortByDescendingFriendCount = (users) =>
   users.toSorted((a, b) => b.friends.length - a.friends.length);
 
-// Test kodu (mentorun verdiği örnek)
 console.log(
   sortByDescendingFriendCount([
     {
